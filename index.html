@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Bitmap Pro Editor 🖌️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🖌️ Bitmap Pro Editor</h1>
+    <p>Edita y exporta mapas de bits como un profesional</p>
+  </header>
+
+  <main>
+    <section class="canvas-container">
+      <canvas id="bitmapCanvas" width="400" height="400"></canvas>
+    </section>
+
+    <aside class="controls">
+      <div class="control-group">
+        <label for="fileInput" class="btn primary">📂 Cargar Imagen</label>
+        <input type="file" id="fileInput" accept="image/*">
+      </div>
+
+      <div class="control-group">
+        <label for="colorPicker">🎨 Color de Pincel:</label>
+        <input type="color" id="colorPicker" value="#ff0000">
+      </div>
+
+      <h3>🎛️ Filtros</h3>
+      <div class="button-group">
+        <button onclick="invertColors()">🌈 Invertir</button>
+        <button onclick="grayscale()">⚫ Escala de grises</button>
+        <button onclick="sepia()">📜 Sepia</button>
+      </div>
+
+      <h3>💡 Ajustes</h3>
+      <div class="button-group">
+        <button onclick="adjustBrightness(50)">☀️ Brillo +</button>
+        <button onclick="adjustBrightness(-50)">🌑 Brillo -</button>
+        <button onclick="adjustContrast(40)">🎚️ Contraste +</button>
+        <button onclick="adjustContrast(-40)">🎚️ Contraste -</button>
+      </div>
+
+      <h3>🧹 Utilidades</h3>
+      <div class="button-group">
+        <button class="danger" onclick="clearCanvas()">🗑️ Limpiar</button>
+        <button class="success" onclick="exportPNG()">💾 Exportar PNG</button>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <small>John's Bitmap Pro Editor &copy; 2025</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
